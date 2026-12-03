@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Executive AI &amp; IT Leadership Suite Showcase — interactive local architecture overview across AI governance, agent oversight, PMO, IT operations, AI portfolio investment, and hybrid FinOps."
+    />
+    <title>Executive AI &amp; IT Leadership Suite — Architecture Showcase</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#modules-heading">Skip to portfolio modules</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="header-badges">
+          <span class="badge badge-primary">Executive Portfolio Showcase</span>
+          <span class="badge badge-neutral">Synthetic Data Only</span>
+          <span class="badge badge-neutral">Local Scope Verified</span>
+        </div>
+        <h1>Executive AI &amp; IT Leadership Suite</h1>
+        <p class="subtitle">
+          Executive decision-support portfolio across AI governance, agent oversight, PMO delivery,
+          IT operations, AI investment, and hybrid FinOps — six public demonstrations aligned to
+          the operating model of Executive Command Center.
+        </p>
+        <div class="kpi-strip" id="kpi-strip" aria-label="Portfolio summary metrics"></div>
+      </div>
+    </header>
+
+    <main class="container main-content">
+      <section class="card architecture-section" aria-labelledby="architecture-heading">
+        <div class="section-header">
+          <div>
+            <h2 id="architecture-heading">Architecture &amp; Operating Model</h2>
+            <p class="section-lead">
+              Conceptual alignment connecting six specialized public portfolio demonstrations to
+              the private-source Executive Command Center capstone.
+            </p>
+          </div>
+          <span class="pill-tag">No Shared Live Production Pipelines</span>
+        </div>
+
+        <figure class="architecture-figure">
+          <img
+            id="architecture-image"
+            src="/assets/suite-architecture.webp"
+            alt="Executive AI &amp; IT Leadership Suite Architecture Overview"
+            width="880"
+            height="495"
+            loading="eager"
+          />
+          <figcaption id="architecture-caption"></figcaption>
+        </figure>
+      </section>
+
+      <section class="controls-section card" aria-labelledby="controls-heading">
+        <div class="section-header">
+          <h2 id="controls-heading">Explore Public Portfolio Demonstrations</h2>
+          <button type="button" id="reset-prefs-btn" class="btn btn-secondary">
+            Reset Filters
+          </button>
+        </div>
+
+        <div class="controls-grid">
+          <div class="search-group">
+            <label for="module-search" class="control-label">Search modules, questions, or capabilities</label>
+            <input
+              id="module-search"
+              type="search"
+              name="q"
+              maxlength="120"
+              placeholder="e.g., ISO 42001, FinOps, agent, PMO, SecOps..."
+              autocomplete="off"
+              spellcheck="false"
+            />
+          </div>
+
+          <div class="view-controls">
+            <span class="control-label">Layout &amp; Boundary Details</span>
+            <div class="toggle-row">
+              <button type="button" id="view-grid-btn" class="btn btn-toggle" aria-pressed="true">
+                Detailed Cards
+              </button>
+              <button type="button" id="view-compact-btn" class="btn btn-toggle" aria-pressed="false">
+                Compact List
+              </button>
+              <label class="checkbox-label" for="toggle-synthetic">
+                <input type="checkbox" id="toggle-synthetic" checked />
+                <span>Show synthetic boundaries</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div
+          id="pillar-filters"
+          class="pillar-tabs"
+          role="tablist"
+          aria-label="Filter by executive pillar"
+        ></div>
+
+        <div class="status-bar" aria-live="polite">
+          <p id="results-summary" class="results-summary"></p>
+          <p id="recovery-notice" class="recovery-notice" hidden></p>
+        </div>
+      </section>
+
+      <section aria-labelledby="modules-heading">
+        <h2 id="modules-heading" class="visually-hidden">Six Public Portfolio Demonstration Modules</h2>
+        <div id="modules-container" class="modules-grid"></div>
+        <div id="empty-state" class="card empty-state" hidden>
+          <h3>No matching portfolio modules</h3>
+          <p>Try clearing your search query or selecting All Pillars to inspect all six demonstrations.</p>
+          <button type="button" id="empty-reset-btn" class="btn btn-primary">Show All Modules</button>
+        </div>
+      </section>
+
+      <section class="card capstone-section" aria-labelledby="capstone-heading">
+        <div class="section-header">
+          <div>
+            <h2 id="capstone-heading">Commercial Capstone: Executive Command Center</h2>
+            <p id="capstone-summary" class="section-lead"></p>
+          </div>
+          <div id="capstone-badges" class="capstone-badges"></div>
+        </div>
+
+        <div class="capstone-layout">
+          <figure class="capstone-figure">
+            <img
+              id="capstone-image"
+              src="/assets/executive-command-center-preview.webp"
+              alt="Executive Command Center — Commercial Executive Interface"
+              width="840"
+              height="472"
+              loading="lazy"
+            />
+          </figure>
+          <div class="capstone-details">
+            <h3>Consolidated Executive Perspectives</h3>
+            <ul id="capstone-perspectives" class="perspectives-list"></ul>
+            <p id="capstone-boundary" class="boundary-callout"></p>
+            <a
+              id="capstone-link"
+              class="btn btn-primary"
+              href="https://executive-command-center-one.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Open Executive Command Center Landing
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          &copy; Jovan Franco. All Rights Reserved. Public portfolio showcase and architectural
+          overview — synthetic fixtures only; not a production system claim or third-party
+          certification.
+        </p>
+        <p class="footer-links">
+          <a href="https://github.com/jovfranco-tech" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+          <span aria-hidden="true">&middot;</span>
+          <a href="https://www.jovanfranco.com" target="_blank" rel="noopener noreferrer">Website &amp; Insights</a>
+        </p>
+      </div>
+    </footer>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

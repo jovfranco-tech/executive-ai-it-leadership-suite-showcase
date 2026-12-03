@@ -1,0 +1,21 @@
+{
+  "name": "executive-ai-it-leadership-suite-showcase",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency local interactive architecture showcase and verification suite for the Executive AI & IT Leadership Suite (synthetic portfolio data only).",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "lint": "node scripts/lint.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "preview": "node scripts/preview-server.mjs",
+    "verify": "npm run lint && npm run build && npm test && npm run smoke"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "license": "SEE LICENSE IN README.md"
+}

@@ -185,21 +185,42 @@ Commercial source code, backend schemas, proprietary scoring heuristics and inte
 
 ---
 
+## Local Interactive Architecture Preview & Verification
+
+This repository includes a **zero-dependency** local static architecture showcase (`public/`, `lib/showcase-catalog.mjs`, `scripts/preview-server.mjs`) and automated `node:test` verification suite (`tests/`), strictly scoped to synthetic portfolio data with zero live backend integrations and zero auto-deployments (`vercel.json` sets `"git": { "deploymentEnabled": false }`).
+
+### Requirements
+
+- Node.js `>= 20.0.0` (zero external npm packages required; `dependencies` and `devDependencies` are empty).
+
+### Commands
+
+```bash
+# Run syntax/XSS/CSP/secret lint, deterministic dist/ build, full node:test suite, and loopback HTTP smoke
+npm run verify
+
+# Run individual checks
+npm run lint
+npm run build
+npm test
+npm run smoke
+
+# Launch the local loopback preview on http://127.0.0.1:4173
+npm run preview
+```
+
+For full security boundaries, header policies, and operational procedures, see [Operational Runbook](docs/OPERATIONAL_RUNBOOK.md) and [Security Policy](SECURITY.md).
+
+---
+
 ## Intellectual Property & Responsible Disclosure
 
 © Jovan Franco. All Rights Reserved.  
 This repository is provided as a public portfolio showcase and architectural overview. Reproduction, redistribution or commercial use without prior written consent is prohibited.
 
-## Estado verificado 2026-11-25
+## Verified State & Historical Record
 
-Resultado de la consolidación de ramas (solo hechos comprobados en git; no es una certificación ni una medición de producto).
-
-- No hay `package.json` en la raíz de `main`.
-- Archivos de prueba detectados: 0. **Las pruebas no se ejecutaron en esta pasada de consolidación** (sin instalar dependencias) salvo que se indique lo contrario en `docs/governance/BRANCH_CONSOLIDATION_PLAN_20261125.md`.
-- Ramas anteriores con trabajo propio (incluida la reescritura de README `docs/readme-reconciliation-001`) se conservan como tags `archive/20261125/*`; su contenido no se fusionó por no poder verificarse contra el código.
-- Detalle de la consolidación: `docs/governance/BRANCH_CONSOLIDATION_PLAN_20261125.md`.
-
-## Repository consolidation (2026-11-25)
-
-This repository keeps a single branch, `main`. Branch heads are preserved as `archive/20261125/*` tags.
-Content that only existed on branches is under [docs/history/recovered-20261125/](docs/history/recovered-20261125/INDEX.md), as historical material.
+- **Canonical product state**: [ALORIA_PRODUCT_STATE.yaml](ALORIA_PRODUCT_STATE.yaml) (`COMPLETE_LOCAL_SCOPE_VERIFIED` — local showcase scope only; does not represent a live production backend deployment or third-party certification).
+- **Operational & verification guide**: [docs/OPERATIONAL_RUNBOOK.md](docs/OPERATIONAL_RUNBOOK.md).
+- **Branch consolidation record (2026-11-25)**: [docs/governance/BRANCH_CONSOLIDATION_PLAN_20261125.md](docs/governance/BRANCH_CONSOLIDATION_PLAN_20261125.md).
+- **Historical recovered branch material (2026-11-25)**: [docs/history/recovered-20261125/INDEX.md](docs/history/recovered-20261125/INDEX.md) (preserved as archive tags `archive/20261125/*`).
