@@ -1,0 +1,13 @@
+# Build output and local tooling
+dist/
+node_modules/
+coverage/
+
+# Environment files
+.env
+.env.*
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+*.log

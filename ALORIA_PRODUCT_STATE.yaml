@@ -1,23 +1,36 @@
 schema_version: "1.0"
 product: "Executive AI & IT Leadership Suite Showcase"
 repository: "jovfranco-tech/executive-ai-it-leadership-suite-showcase"
-state_date: "2026-10-07"
+state_date: "2026-12-03"
 canonical_branch: "main"
-canonical_main_status: "CANONICAL_ACCEPTED"
+canonical_main_status: "COMPLETE_LOCAL_SCOPE_VERIFIED"
 classification: "SHOWCASE_CANONICAL"
-current_phase: "showcase_current_main"
-canonical_candidate_sha: "5e111bbb06eb4a14d3722c28e664f8fd7269802a"
-software_closeable_remaining: "all known showcase PRs are merged; keep claims scoped to demonstrations and linked evidence"
+current_phase: "showcase_local_scope_verified"
+previous_canonical_sha: "bf2c8b24a1245060d5be6700bcfbb596ba983fbe"
+product_model: "Public static executive architecture showcase and zero-dependency local interactive preview (synthetic data only; no live production backend, no commercial source code, no SaaS billing)"
+dim_g_status: "NOT_APPLICABLE_BY_PRODUCT_MODEL"
+is_commercial_target: false
+zero_deployment_guardrail:
+  vercel_git_deployment_enabled: false
+  deployments_delta_policy: 0
+software_closeable_remaining: "none within local showcase scope; keep all claims strictly scoped to synthetic public demonstrations and linked evidence"
 external_gates:
   - "underlying product evidence remains authoritative"
   - "no standalone certification claim"
+  - "commercial capstone source and backend remain private and outside this repository"
 evidence_boundary:
   candidate_is_not_main: false
   main_is_not_production_claim: true
   technical_gold_is_not_third_party_certification: true
   commercial_proof_is_separate: true
+  synthetic_data_only: true
 promotion_policy:
   blind_merge_allowed: false
   exact_sha_validation_required: true
   preserve_non_claims: true
   production_deploy_requires_explicit_authorization: true
+local_verification_scope:
+  zero_production_dependencies: true
+  interactive_preview: "public/index.html + public/styles.css + public/app.js + lib/showcase-catalog.mjs"
+  verify_command: "npm run verify"
+  operational_runbook: "docs/OPERATIONAL_RUNBOOK.md"
